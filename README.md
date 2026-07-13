@@ -5,17 +5,8 @@
 
 ### Mathematical explanation
 
-[
-\hat{P}*t = P*{t-1} \cdot (1 + \hat{r}_t),
-]
-
-where (\hat{r}_t \approx 0) because daily returns are very small and the MAPE is approximately 0.6%.
-
-Therefore:
-
-[
-\hat{P}*t \approx P*{t-1}
-]
+P̂_t = P_{t-1} · (1 + r̂_t),   where r̂_t ≈ 0 (daily returns are very small, MAPE ≈ 0.6%)
+=> P̂_t ≈ P_{t-1}
 
 In other words, the predicted price is determined almost entirely by (P_{t-1}), rather than by the return forecast (\hat{r}_t) itself. Even if the model predicts returns as pure noise, the price chart may still look “perfect” because prices behave approximately like a random walk. The assumption that “tomorrow’s price will be close to today’s price” is already a very strong price forecast.
 
